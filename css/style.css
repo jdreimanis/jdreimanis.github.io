@@ -219,8 +219,7 @@ h2.sec .ico { width: 1.35em; height: 1.35em; color: var(--red-text); }
 .edu .meta { color: var(--muted); font-size: .9rem; }
 
 .find { text-align: center; margin: 2.6rem 0 0; padding: 2rem 1rem; border-top: 3px solid var(--red); }
-.find-h { font-family: var(--head); font-weight: 600; text-transform: uppercase; letter-spacing: .05em; font-size: 1.7rem; color: var(--ink); margin-bottom: .4rem; }
-.find-t { font-size: 1.15rem; margin-bottom: 1.2rem; }
+.find-h { font-family: var(--head); font-weight: 600; text-transform: uppercase; letter-spacing: .05em; font-size: 1.7rem; color: var(--ink); margin-bottom: 1.2rem; }
 .foot { text-align: center; font-size: .88rem; color: var(--muted); padding: 1.2rem 1rem 2rem; border-top: 1px solid var(--card-line); }
 
 /* Scroll reveal, pure CSS. Content is visible by default if unsupported. */
